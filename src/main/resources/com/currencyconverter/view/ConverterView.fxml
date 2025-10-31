@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.image.*?>
+
+<VBox xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.currencyconverter.controller.ConverterController"
+      alignment="CENTER" spacing="15" style="-fx-padding: 20; -fx-background-color: #f4f4f4;">
+
+    <Label text="Real-Time Currency Converter" style="-fx-font-size: 18; -fx-font-weight: bold;"/>
+
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <TextField fx:id="amountField" promptText="Enter amount" prefWidth="120"/>
+        <ComboBox fx:id="fromCurrency" prefWidth="180"/>
+        <ImageView fx:id="fromFlag" fitWidth="24" fitHeight="24"/>
+    </HBox>
+
+    <HBox alignment="CENTER" spacing="10">
+        <Label text="→" style="-fx-font-size: 20;"/>
+    </HBox>
+
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <TextField fx:id="resultField" editable="false" prefWidth="120"/>
+        <ComboBox fx:id="toCurrency" prefWidth="180"/>
+        <ImageView fx:id="toFlag" fitWidth="24" fitHeight="24"/>
+    </HBox>
+
+    <Label fx:id="statusLabel" text="Loading rates..." style="-fx-text-fill: gray;"/>
+
+    <Button text="Swap Currencies" onAction="#swapCurrencies" />
+</VBox>

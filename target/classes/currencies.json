@@ -1,0 +1,12 @@
+{
+  "USD": { "name": "US Dollar", "flag": "USD.png" },
+  "EUR": { "name": "Euro", "flag": "EUR.png" },
+  "GBP": { "name": "British Pound", "flag": "GBP.png" },
+  "JPY": { "name": "Japanese Yen", "flag": "JPY.png" },
+  "BDT": { "name": "Bangladeshi Taka", "flag": "BDT.png" },
+  "INR": { "name": "Indian Rupee", "flag": "INR.png" },
+  "CAD": { "name": "Canadian Dollar", "flag": "CAD.png" },
+  "AUD": { "name": "Australian Dollar", "flag": "AUD.png" },
+  "CNY": { "name": "Chinese Yuan", "flag": "CNY.png" },
+  "SGD": { "name": "Singapore Dollar", "flag": "SGD.png" }
+}
